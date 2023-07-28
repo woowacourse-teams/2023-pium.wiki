@@ -8,3 +8,15 @@
 |:-----------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|
 | <a href="https://github.com/yeonkkk"><img src="https://avatars.githubusercontent.com/u/88660886?v=4" width=400px alt="조이"/></a> | <a href="https://github.com/kim0914"><img src="https://avatars.githubusercontent.com/u/68818952?v=4" width=400px alt="그레이"/></a> | <a href="github.com/Choi-JJunho"><img src="https://avatars.githubusercontent.com/u/49794401?v=4" width=400px alt="주노"/></a> | <a href="https://github.com/rawfishthelgh"><img src="https://avatars.githubusercontent.com/u/79038908?v=4" width=400px alt="하마드"></a> | <a href="https://github.com/hozzijeong"><img src="https://avatars.githubusercontent.com/u/50974359?v=4" width=400px alt="클린"></a> | <a href="https://github.com/WaiNaat"><img src="https://avatars.githubusercontent.com/u/77872742?v=4" width=400px alt="참새"></a> | <a href="https://github.com/bassyu"><img src="https://avatars.githubusercontent.com/u/54442420?v=4" width=400px alt="쵸파"></a> |
 |                                   [조이](https://github.com/yeonkkk)                                    |                                   [그레이](https://github.com/kim0914)                                    |                                 [주노](https://github.com/Choi-JJunho)                                  |                                                [하마드](https://github.com/rawfishthelgh)                                                |                                 [클린](https://github.com/hozzijeong)                                  |                                   [참새](https://github.com/WaiNaat)                                   |                                   [쵸파](https://github.com/bassyu)                                    |
+
+
+
+- [📝 피움의 그라운드 룰](https://github.com/woowacourse-teams/2023-pium/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+
+- [🙏 피움 집사들의 사용법](https://github.com/woowacourse-teams/2023-pium/wiki/%EB%82%98-%EC%82%AC%EC%9A%A9%EB%B2%95)
+
+- [🌲 피움의 브랜치 정책](https://github.com/woowacourse-teams/2023-pium/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
+
+- [💬 피움의 킥오프 미팅](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
+
+- [💚 피움의 주간회고](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%9A%8C%EA%B3%A0)
