@@ -26,7 +26,7 @@
 # 기술스택
 
 ## 프론트엔드
-<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/130bb0f4-fd2b-4501-bf2d-6de145b63936" width="400px">
+<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/e82706fe-8ee6-4afa-bb2e-13b760c67fcd" width="400px">
 
 ## 백엔드
 <img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/deac029e-e53b-4e60-b86f-ecf2b8d6b945" width="400px">
