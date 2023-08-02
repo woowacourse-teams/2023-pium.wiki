@@ -2,6 +2,9 @@
 
 피움🌱 의 Wiki에 오신걸 환영합니다 🎉
 
+- [📝 피움 기술블로그 바로가기](https://pium-official.github.io/)
+- [📸 피움 인스타그램 바로가기](https://www.instagram.com/official_pium)
+
 ## 피움의 집사들을 소개합니다 🤗
 
 |                                                             Backend                                                             |                                                              Backend                                                               |                                                             Backend                                                              |                                                                Backend                                                                |                                                             Frontend                                                              |                                                            Frontend                                                            |                                                             Frontend                                                              |
@@ -14,13 +17,8 @@
 # 피움 Wiki 둘러보기
 
 - [📝 피움의 그라운드 룰](https://github.com/woowacourse-teams/2023-pium/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-
-- [🙏 피움 집사들의 사용법](https://github.com/woowacourse-teams/2023-pium/wiki/%EB%82%98-%EC%82%AC%EC%9A%A9%EB%B2%95)
-
 - [🌲 피움의 브랜치 정책](https://github.com/woowacourse-teams/2023-pium/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
-
 - [💬 피움의 킥오프 미팅](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
-
 - [💚 피움의 주간회고](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%9A%8C%EA%B3%A0)
 
 # 기술스택
