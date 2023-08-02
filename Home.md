@@ -20,3 +20,14 @@
 - [💬 피움의 킥오프 미팅](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
 
 - [💚 피움의 주간회고](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%9A%8C%EA%B3%A0)
+
+# 기술스택
+
+## 프론트엔드
+<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/130bb0f4-fd2b-4501-bf2d-6de145b63936" width="400px">
+
+## 백엔드
+<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/deac029e-e53b-4e60-b86f-ecf2b8d6b945" width="400px">
+
+## 인프라
+<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/dc603dd0-146e-4d13-84eb-c9449419ba72" width="400px">
