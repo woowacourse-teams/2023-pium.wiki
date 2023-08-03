@@ -34,4 +34,4 @@
 
 # 아키텍처
 
-<img width="1200px" alt="image" src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/6f654fbc-ab13-41ab-94a5-4d8bba8c55ec">
+<img width="1200" alt="image" src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/8895ef8a-c38a-4c10-b4f2-f5ff2e0e9b03">
