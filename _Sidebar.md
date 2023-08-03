@@ -10,7 +10,6 @@
 - [📝 피움의 그라운드 룰](https://github.com/woowacourse-teams/2023-pium/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [🌲 피움의 브랜치 정책](https://github.com/woowacourse-teams/2023-pium/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
 - [💬 피움의 킥오프 미팅](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
-- [💚 피움의 주간회고](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%9A%8C%EA%B3%A0)
 
 ## 🍗 백엔드
 
@@ -18,10 +17,10 @@
 
 - [[FE] 리액트 쿼리 사용](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%82%AC%EC%9A%A9)
 
-## 💬 팀 회고
+## 💚 팀 주간 회고
 
-- [1주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [2주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [3주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [4주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [5주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [💬 1주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [💬 2주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [💬 3주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [💬 4주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [💬 5주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
