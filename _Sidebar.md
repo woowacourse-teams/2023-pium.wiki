@@ -1,6 +1,6 @@
 # 피움 🌱
 
-## 🏡 메인페이지
+## [🏡 메인페이지](https://github.com/woowacourse-teams/2023-pium/wiki)
 
 - [📝 피움 기술블로그 바로가기](https://pium-official.github.io/)
 - [📸 피움 인스타그램 바로가기](https://www.instagram.com/official_pium)
