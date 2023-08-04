@@ -26,13 +26,17 @@
 ## SWR
 
 https://github.com/vercel/swr
+
 Next.js 팀에서 만들었어요
+
 데이터 캐싱이라는 측면에만 집중해서 상대적으로 가벼워요
 
 ## React Query
 
 https://tanstack.com/query/v5/docs/react
+
 데이터 캐싱만이 아니라 에러 핸들링, 무한 스크롤 등 다양한 기능을 지원합니다.
+
 리액트 쿼리의 useQuery 와 SWR의 useSWR 기능을 하는 함수를 비교했을 때 리액트 쿼리에서 굉장히 많은 상태를 알려주기 때문에 다양한 상황을 고려한 UI를 보여주기에 좋다고 생각합니다.
 
 ## Redux, Recoil 등 다른 전역 상태 라이브러리
