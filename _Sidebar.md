@@ -13,6 +13,8 @@
 
 ## 🍗 백엔드
 
+- [[BE] 코드컨벤션](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 ## 🎨 프론트엔드
 
 - [[FE] 리액트 쿼리 사용](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%82%AC%EC%9A%A9)
