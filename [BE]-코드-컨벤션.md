@@ -17,7 +17,8 @@ pium
 
 - 빌더 사용 시, 클래스 레벨에 @Builder , @AllArgsConstructor(access = AccessLevel.PRIVATE) 사용한다.
 - 하나의 DTO내에서만 필요한 클래스의 경우 내부 클래스로 작성 한다. 이 때, 내부 클래스는 static으로 작성한다.
-  - ex) 
+
+재정의 예시는 다음과 같다.
 ```java
 @Getter
 @Builder
@@ -64,6 +65,26 @@ public class PetPlantResponse {
 - 개발자가 예측하지 못한 예외에 대한 1차적인 처리를 해준다.
 - 스프링 MVC와 관련된 예외는 모두 GlobalExceptionHandler에서 처리한다.
 - 제공해주는 기본 메세지를 우선적으로 사용하고, 이후에 수정이 필요하면 override한다.
+
+### 엔티티의 equals 재정의
+
+- 엔티티의 equals는 다음을 고려하여 재정의한다.
+  - 동일한 클래스여야한다.
+  - 영속화 과정에서 Proxy로 감싸져있는 객체의 경우 HibernateProxy 객체의 동등성도 함께 비교한다.
+  - 준영속상태의 객체를 고려하여 entity.id가 아닌 entity.getId()를 이용하여 비교한다.
+
+재정의 예시는 다음과 같다
+```java
+ public final boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null) return false;
+        Class<?> oEffectiveClass = o instanceof HibernateProxy ? ((HibernateProxy) o).getHibernateLazyInitializer().getPersistentClass() : o.getClass();
+        Class<?> thisEffectiveClass = this instanceof HibernateProxy ? ((HibernateProxy) this).getHibernateLazyInitializer().getPersistentClass() : this.getClass();
+        if (thisEffectiveClass != oEffectiveClass) return false;
+        DictionaryPlant that = (DictionaryPlant) o;
+        return getId() != null && Objects.equals(getId(), that.getId());
+    }
+```
 
 ### 기타
 - api 명세 수정 내용이 이뤄지는 즉시 프론트에 전달할 것
