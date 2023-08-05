@@ -17,7 +17,7 @@
 
 ## 🎨 프론트엔드
 
-- [[FE] 리액트 쿼리 사용](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%82%AC%EC%9A%A9)
+- [[FE] 리액트 쿼리 사용](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
 
 ## 💚 팀 주간 회고
 
