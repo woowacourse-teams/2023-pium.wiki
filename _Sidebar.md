@@ -26,3 +26,4 @@
 - [💬 3주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [💬 4주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [💬 5주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-5%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [💬 6주차 회고](https://github.com/woowacourse-teams/2023-pium/wiki/%5B%ED%9A%8C%EA%B3%A0%5D-6%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
