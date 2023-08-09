@@ -25,3 +25,13 @@ Reformat code, Optimize imports 체크
 <img width="1200px" alt="image" src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/479567d5-dae3-4549-aa7b-66f0d8d8319b">
 
 - Optimize imports 전부 체크
+
+## 파일 마지막 개행 설정
+
+[참고 자료](https://velog.io/@junho5336/No-newline-at-end-of-file)
+
+`Preference` - `Editor` - `General` - `On Save`
+
+- Ensure every saved file ends with a line break 항목 체크
+
+<img width="1200px" alt="image" src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/9d209bbc-73f9-4242-b6da-b1d09617c0bd">
