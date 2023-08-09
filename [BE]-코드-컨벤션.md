@@ -86,6 +86,10 @@ public class PetPlantResponse {
     }
 ```
 
+### assertAll -> assertSoftly
+
+assertAll을 사용해야하는 테스트는 assertSoftly로 작성한다.
+
 ### 기타
 - api 명세 수정 내용이 이뤄지는 즉시 프론트에 전달할 것
 - controller, service 메서드 네이밍
