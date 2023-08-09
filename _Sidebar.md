@@ -13,6 +13,7 @@
 
 ## 🍗 백엔드
 
+- [[BE] 인텔리제이 설정](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
 - [[BE] 코드컨벤션](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 🎨 프론트엔드
