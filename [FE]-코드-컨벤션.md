@@ -1,7 +1,8 @@
 ## 기본
 
-절대 경로의 import 순서는 prettier를 이용해 조정한다.
-css는 stylelint를 이용해 통일된 구성을 갖게 한다
+절대 경로의 import 순서는 prettier를 이용해 조정합니다.
+
+css는 stylelint를 이용합니다.
 
 ## Component
 
