@@ -48,3 +48,4 @@
 # QueryDsl
 
 - 동적쿼리 작성을 위해 도입
+- [피움 서비스의 Querydsl 도입 이유](https://pium-official.github.io/why_we_applied_querydsl/) 참고
