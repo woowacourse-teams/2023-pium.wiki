@@ -21,6 +21,7 @@
 - [[FE] 리액트 쿼리 사용](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
 - [[FE] 코드 컨벤션](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [[FE] 타겟 환경과 브라우저 지원 범위](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%83%80%EA%B2%9F-%ED%99%98%EA%B2%BD%EA%B3%BC-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84)
+- [[FE] 스타일링, 상태 관리](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81,-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)
 
 ## 💚 팀 주간 회고
 
