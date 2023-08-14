@@ -23,13 +23,13 @@
 # 기술스택
 
 ## 프론트엔드
-<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/2a94446c-9ce3-4408-8ef9-c4cbdabf1fbc" width="500px">
+<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/0661929f-d3d1-4836-b33b-650afd03bdff" width="500px">
 
 ## 백엔드
-<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/deac029e-e53b-4e60-b86f-ecf2b8d6b945" width="400px">
+<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/42e379e4-84c4-4a57-a884-1cc045910913" width="600px">
 
 ## 인프라
-<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/dc603dd0-146e-4d13-84eb-c9449419ba72" width="400px">
+<img src="https://github.com/woowacourse-teams/2023-pium/assets/49794401/df0648f9-e4f8-410c-9e83-daa77372c42c" width="500px">
 
 # 아키텍처
 
