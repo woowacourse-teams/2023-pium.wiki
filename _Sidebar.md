@@ -15,7 +15,7 @@
 
 - [[BE] 인텔리제이 설정](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
 - [[BE] 코드컨벤션](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-
+- [[BE] 기술스택 및 사용 이유](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
 ## 🎨 프론트엔드
 
 - [[FE] 리액트 쿼리 사용](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
