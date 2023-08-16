@@ -6,6 +6,7 @@
 - [📸 피움 인스타그램 바로가기](https://www.instagram.com/official_pium)
 - [🙋 사용자 스토리(페르소나)](https://github.com/woowacourse-teams/2023-pium/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8A%A4%ED%86%A0%EB%A6%AC-(%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98))
 - [🚀 기능 명세](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%94%BC%EC%9B%80-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
+- [🌻 피움 소개글](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%94%BC%EC%9B%80-%EC%86%8C%EA%B0%9C%EA%B8%80)
 
 ## 🙏 팀 문화 및 컨벤션
 
