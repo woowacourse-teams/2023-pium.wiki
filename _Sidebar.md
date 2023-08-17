@@ -13,7 +13,7 @@
 - [📝 피움의 그라운드 룰](https://github.com/woowacourse-teams/2023-pium/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [🌲 피움의 브랜치 정책](https://github.com/woowacourse-teams/2023-pium/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
 - [💬 피움의 킥오프 미팅](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
-- [🇰🇷 피움의 시멘틱 버저닝 규칙] (https://github.com/woowacourse-teams/2023-pium/wiki/%EC%8B%9C%EB%A9%98%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D-%EA%B7%9C%EC%B9%99)
+- [🇰🇷 피움의 시멘틱 버저닝 규칙](https://github.com/woowacourse-teams/2023-pium/wiki/%EC%8B%9C%EB%A9%98%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D-%EA%B7%9C%EC%B9%99)
 ## 🍗 백엔드
 
 - [[BE] 인텔리제이 설정](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
