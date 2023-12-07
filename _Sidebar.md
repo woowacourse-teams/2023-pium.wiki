@@ -14,11 +14,13 @@
 - [🌲 피움의 브랜치 정책](https://github.com/woowacourse-teams/2023-pium/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%95%EC%B1%85)
 - [💬 피움의 킥오프 미팅](https://github.com/woowacourse-teams/2023-pium/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
 - [🇰🇷 피움의 시멘틱 버저닝 규칙](https://github.com/woowacourse-teams/2023-pium/wiki/%EC%8B%9C%EB%A9%98%ED%8B%B1-%EB%B2%84%EC%A0%80%EB%8B%9D-%EA%B7%9C%EC%B9%99)
+
 ## 🍗 백엔드
 
 - [[BE] 인텔리제이 설정](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EC%9D%B8%ED%85%94%EB%A6%AC%EC%A0%9C%EC%9D%B4-%ED%99%98%EA%B2%BD%EC%84%A4%EC%A0%95)
 - [[BE] 코드컨벤션](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [[BE] 기술스택 및 사용 이유](https://github.com/woowacourse-teams/2023-pium/wiki/%5BBE%5D-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EC%9D%B4%EC%9C%A0)
+
 ## 🎨 프론트엔드
 
 - [[FE] 리액트 쿼리 사용](https://github.com/woowacourse-teams/2023-pium/wiki/%5BFE%5D-%EB%A6%AC%EC%95%A1%ED%8A%B8-%EC%BF%BC%EB%A6%AC-%EC%82%AC%EC%9A%A9%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC)
